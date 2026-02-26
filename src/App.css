@@ -1,0 +1,145 @@
+* {
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: #eaeaea;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.box1 {
+  width: 420px;
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(10px);
+  padding: 34px;
+  margin: 8rem 9rem;
+  border-radius: 14px;
+  box-shadow: 1px 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+.box1 h2 {
+  text-align: center;
+  margin-bottom: 18px;
+}
+
+.box1 > div:first-of-type {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.box1 input[type='text'],
+.box1 input {
+  flex: 1;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 14px;
+}
+
+.box1 > div:first-of-type button {
+  background: #111;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.box1 > div:first-of-type button:hover {
+  opacity: 0.85;
+}
+
+/* Filter Buttons */
+.box1 > div:nth-of-type(2) {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.box1 > div:nth-of-type(2) button {
+  padding: 6px 14px;
+  border-radius: 20px;
+  border: 1px solid #aaa;
+  background: white;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.box1 > div:nth-of-type(2) button:hover {
+  background: #111;
+  color: white;
+  border-color: #111;
+}
+
+/* Todo List */
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0;
+}
+
+li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 6px;
+  border-bottom: 1px solid #ddd;
+}
+
+/* Left side (checkbox + text) */
+li span {
+  flex: 1;
+  margin-left: 10px;
+  font-size: 14px;
+}
+
+/* Completed */
+li input:checked + span {
+  text-decoration: line-through;
+  color: gray;
+}
+
+/* Delete Button */
+li button {
+  background: none;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+li button:hover {
+  transform: scale(1.1);
+}
+
+/* Footer */
+p {
+  font-size: 13px;
+  color: #555;
+  margin-top: 10px;
+}
+
+/* Clear Done Button */
+.box1 > button:last-of-type {
+  margin-top: 8px;
+  background: transparent;
+  border: 1px solid #999;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.box1 > button:last-of-type:hover {
+  background: black;
+  color: white;
+  border-color: black;
+}
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+}
